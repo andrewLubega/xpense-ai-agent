@@ -1,0 +1,13 @@
+Category,Monthly Limit,Alert At %
+Housing,"$2,000",90
+Bills & Utilities,$250,90
+Groceries,$500,80
+Dining Out,$200,80
+Transportation,$300,80
+Shopping,$300,80
+Entertainment,$150,80
+Health & Personal Care,$150,80
+Travel,$300,80
+Education,100,80
+Fees & Interest,25,80
+Other,200,80
